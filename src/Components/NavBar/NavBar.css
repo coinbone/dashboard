@@ -1,0 +1,82 @@
+.navbar-urdu {
+  font-family: "noto nastaliq urdu", serif;
+}
+.navbar {
+  background-color: var(--background-color);
+  font-size: var(--text-size);
+  height: 80px;
+}
+/* Icon buttons for Moon/Bell */
+/* Icon buttons for Moon/Bell */
+.icon-btn {
+  /* border: 1px solid #dcdcdc; */
+  /* background-color: white; */
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s ease-in-out;
+}
+
+.icon-btn:hover {
+  background-color: #f5f5f5;
+}
+
+/* Profile button (no Bootstrap arrow) */
+.profile-btn {
+  border: none;
+  background: none;
+  padding: 0;
+}
+
+.profile-btn::after {
+  display: none !important;
+}
+
+/* Profile name next to avatar */
+.profile-name {
+  font-weight: 600;
+  font-size: 15px;
+  color: #000;
+}
+
+/* Dropdown menu styling */
+.profile-menu {
+  min-width: 260px;
+  border-radius: 12px;
+  padding-top: 0;
+  padding-bottom: 0;
+  position: fixed;
+}
+
+/* Top section in dropdown */
+.profile-header {
+  background-color: white;
+}
+
+.profile-fullname {
+  font-weight: 600;
+  font-size: 15px;
+  margin-bottom: 2px;
+}
+
+.profile-email {
+  font-size: 13px;
+  color: #6c757d;
+}
+
+/* Links in dropdown */
+.profile-menu a {
+  font-size: 14px;
+  padding: 8px 16px;
+}
+
+.profile-menu a:hover {
+  background-color: #f8f9fa;
+}
+.input {
+  width: 500px;
+  padding: 12px 20px;
+}

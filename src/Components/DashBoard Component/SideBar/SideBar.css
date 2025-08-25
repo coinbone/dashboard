@@ -1,0 +1,144 @@
+.sidebar {
+  width: 250px;
+  flex-shrink: 0;
+  background-color: #fff;
+  height: 100%;
+  overflow: auto;
+}
+
+.sidebar-item {
+  padding: 0.75em 1em;
+  display: block;
+  transition: background-color 0.15s;
+  border-radius: 5px;
+}
+.sidebar-item button {
+  background: none;
+  border: none;
+  color: #333;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 10px;
+  width: 100%;
+  text-align: left;
+  transition: color 0.3s ease;
+  /* justify-content: space-between; */
+}
+.sidebar-title button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  background: none;
+  border: none;
+  /* padding: 10px 15px; */
+  font-size: 16px;
+  color: #333;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.sidebar-title button.active {
+  color: #007bff;
+  background-color: #ecf3ff;
+  border-radius: 10px;
+}
+/* SideBar.css */
+.sidebar-item.plain.active {
+  background-color: #f0f0f0;
+  font-weight: bold;
+}
+
+.sidebar-item i {
+  transition: font-size 0.3s ease;
+}
+.button-content {
+  display: flex;
+  align-items: center;
+  /* gap: 10px; */
+}
+
+.sidebar-item .button-title {
+  transition: opacity 0.3s ease;
+}
+.sidebar.collapsed .button-title {
+  opacity: 0;
+  pointer-events: none;
+  width: 0;
+}
+
+.toggle-icon {
+  display: flex;
+  align-items: center;
+}
+
+.toggle-btn {
+  transition: transform 0.3s ease;
+}
+
+.sidebar-item.open .toggle-btn {
+  transform: rotate(180deg); /* Rotate arrow when open */
+}
+.sidebar-item button.active {
+  color: #007bff; /* Change to your desired active color */
+  background-color: #ecf3ff;
+}
+
+.sidebar-item button:hover {
+  background-color: #ecf3ff;
+  border-radius: 10px;
+}
+/* .sidebar-item:hover {
+  background-color: #ecf3ff;
+} */
+
+.sidebar-title {
+  display: flex;
+  font-size: 1.2em;
+  justify-content: space-between;
+  /* color: #fff; */
+}
+.sidebar-title span i {
+  display: inline-block;
+  width: 1.5em;
+}
+.sidebar-title .toggle-btn {
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+.sidebar-item.open > .sidebar-title .toggle-btn {
+  transform: rotate(180deg);
+}
+.sidebar-content {
+  padding-top: 0.25em;
+  margin-left: 50px;
+  height: 0;
+  overflow: hidden;
+}
+
+.sidebar-item.open > .sidebar-content {
+  height: auto;
+}
+
+.sidebar-item.plain {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  background: none;
+  border: none;
+  padding: 10px 15px;
+  font-size: 16px;
+  color: #333;
+  text-align: left;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.sidebar-item.plain:hover {
+  color: #007bff;
+}
+.sidebar-item.plain i {
+  display: inline-block;
+  width: 1.7em;
+}

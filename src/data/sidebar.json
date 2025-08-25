@@ -1,0 +1,19 @@
+[
+    {
+        "title": "Dashboard",
+        "icon": "bi bi-grid",
+        "heading":"Menu",
+        "childrens": [
+            {
+                "title": "Ecommerce",
+                "path": "/ecommerce"
+              
+            },
+            {
+                  "title": "Home",
+                "path": "/home"
+            }
+        ]
+    }
+]
+           

@@ -1,0 +1,93 @@
+.card-container {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  max-width: 100%;
+}
+.card-headers {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+.card-headers h4 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
+.subtext {
+  font-size: 14px;
+  color: #777;
+}
+
+.progress-wrapper {
+  position: relative;
+  width: 250px;
+  margin: 20% 10% 0 10%;
+}
+
+.growth-badge {
+  position: absolute;
+  bottom: 80px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #e6f9f0;
+  color: #00b37e;
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 12px;
+}
+
+.message {
+  text-align: center;
+  font-size: 14px;
+  color: #555;
+  margin: 20px 0;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-around;
+  border-top: 1px solid #eee;
+  padding-top: 15px;
+}
+
+.stat {
+  text-align: center;
+  font-size: 14px;
+}
+.stat .target-stat {
+  display: flex;
+}
+.stat span {
+  display: block;
+  font-size: 14px;
+}
+
+.stat strong {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+.up {
+  color: #00b37e;
+}
+
+.down {
+  color: #ff4d4f;
+}
+@media (max-width: 768px) {
+  .progress-wrapper {
+    position: relative;
+    width: 185px;
+    margin: 20% 10% 0 10%;
+  }
+  .growth-badge {
+    position: absolute;
+    bottom: 50px;
+  }
+}

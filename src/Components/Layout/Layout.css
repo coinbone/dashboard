@@ -1,0 +1,12 @@
+.main {
+  display: flex;
+}
+
+.sidebar-wrapper {
+  transition: width 0.3s ease;
+}
+
+.containers {
+  flex: 1;
+  /* padding: 20px; */
+}

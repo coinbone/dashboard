@@ -1,0 +1,77 @@
+/* Tooltip */
+.custom-tooltip {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 8px 12px;
+  border-radius: 8px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.tooltip-label {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.tooltip-item {
+  display: flex;
+  align-items: center;
+  margin-top: 4px;
+  font-size: 14px;
+}
+
+.tooltip-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 6px;
+}
+.card-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap; /* allows moving below */
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+/* Toggle filter buttons */
+.filter-toggle {
+  position: relative;
+  display: flex;
+  background: #f1f5f9;
+  border-radius: 8px;
+  overflow: hidden;
+  width: 270px;
+}
+
+.filter-btn {
+  flex: 1;
+  padding: 6px 0;
+  border: none;
+  background: transparent;
+  font-size: 14px;
+  font-weight: 500;
+  color: #64748b;
+  cursor: pointer;
+  z-index: 1;
+  transition: color 0.3s ease;
+}
+
+.filter-btn.active {
+  color: #111827;
+  font-weight: 600;
+}
+
+.filter-highlight {
+  position: absolute;
+  top: 0;
+  left: 0;
+  /* right: 0; */
+  width: 33.33%;
+  height: 100%;
+  background: #e0e7ff;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}

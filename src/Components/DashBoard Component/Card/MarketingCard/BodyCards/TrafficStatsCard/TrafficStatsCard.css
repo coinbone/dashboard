@@ -1,0 +1,149 @@
+.traffic-card {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 2px 16px rgba(60, 72, 88, 0.07);
+  padding: 24px;
+  min-width: 320px;
+  font-family: "Inter", sans-serif;
+  max-width: 100%;
+}
+
+.traffic-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.traffic-card-title {
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.filter-toggle {
+  position: relative;
+  display: flex;
+  background: #f1f5f9;
+  border-radius: 8px;
+  overflow: hidden;
+  width: 270px;
+  margin-bottom: 16px;
+}
+
+.filter-btn {
+  flex: 1;
+  padding: 6px 0;
+  border: none;
+  background: transparent;
+  font-size: 14px;
+  font-weight: 500;
+  color: #64748b;
+  cursor: pointer;
+  z-index: 1;
+  transition: color 0.3s ease;
+}
+
+.filter-btn.active {
+  color: #111827;
+  font-weight: 600;
+}
+
+.filter-highlight {
+  position: absolute;
+  top: 0;
+  left: 0;
+  /* right: 0; */
+  width: 33.33%;
+  height: 100%;
+  background: #e0e7ff;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.traffic-card-stat {
+  margin-bottom: 18px;
+}
+
+/* .traffic-card-stat-label {
+  font-weight: 500;
+  color: #222;
+} */
+
+.traffic-card-stat-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.traffic-card-footer{
+    display: flex;
+    align-items: center;
+    gap:0.5rem
+}
+.traffic-card-stat-value {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-top: 2px;
+  margin-bottom: 2px;
+}
+
+.traffic-card-stat-change {
+  font-size: 0.98rem;
+  /* font-weight: 600; */
+}
+
+.traffic-card-stat-desc {
+  color: #7a7a7a;
+  font-size: 0.95rem;
+  margin-left: 6px;
+}
+
+.traffic-card-divider {
+  border: none;
+  border-top: 1px solid gray;
+  margin: 12px 0;
+}
+
+.traffic-card-chart {
+  width: 80px;
+  height: 24px;
+  margin-left: 8px;
+}
+
+/* Responsive styles */
+@media (max-width: 600px) {
+  .traffic-card {
+    padding: 12px;
+    min-width: unset;
+    border-radius: 12px;
+  }
+  .traffic-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+  .filter-toggle {
+    font-size: 0.95rem;
+    margin-bottom: 12px;
+  }
+  .traffic-card-stat-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+  .traffic-card-stat-value {
+    font-size: 1.1rem;
+  }
+  .traffic-card-stat-change {
+    font-size: 0.95rem;
+  }
+  .traffic-card-chart {
+    width: 60px;
+    height: 18px;
+    margin-left: 0;
+    margin-top: 6px;
+  }
+  .traffic-card-divider {
+    margin: 8px 0;
+  }
+}
